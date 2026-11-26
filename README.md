@@ -1,5 +1,7 @@
 # Rainbow for Zotero
 
+[![Zotero Plugins grade](https://zoteroplugins.org/badge/zotero-rainbow.svg)](https://zoteroplugins.org/p/zotero-rainbow)
+
 Rainbow is an add-on for Zotero's native PDF Reading Mode. It helps you keep your place in a paper by giving the current sentence a subtle background.
 
 Version 0.1.0-alpha.3 is an Alpha preview. This preview was tested on Zotero 10.0.9 on macOS. Other platforms and Zotero builds are unverified.
